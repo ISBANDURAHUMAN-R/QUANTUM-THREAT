@@ -8,11 +8,11 @@
 This framework provides a quantum-inspired cyber threat detection engine engineered for teleportation-based Quantum Digital Signature (QDS) protocols. It identifies threats to digital signature authenticity and integrity without relying on artificial intelligence or machine learning heuristics. Security verification is derived strictly from foundational quantum mechanics, including Pauli error decomposition, Bell-CHSH entanglement witnesses, and rigorous statistical threshold bounds.
 
 ## ❖ Key Features
-- ▪ Multi-party quantum teleportation QDS protocol implementation connecting Alice (Signer), Bob (Recipient), and Charlie (Auditor).
-- ▫ Non-AI threat detection utilizing Quantum Bit Error Rate (QBER) analysis and Bell-CHSH entanglement correlation witnesses.
-- ▴ Rigorous statistical threshold testing using one-tailed Hoeffding bounds and exact Binomial p-values.
-- ▿ Simulation engine for 7 quantum cyber attack vectors: intercept-resend, ancilla probing, MITM, forgery, framing, replay, and channel jamming.
-- ⬡ Interactive web-based cyber command center dashboard and command-line execution runner.
+- Multi-party quantum teleportation QDS protocol implementation connecting Alice (Signer), Bob (Recipient), and Charlie (Auditor).
+- Non-AI threat detection utilizing Quantum Bit Error Rate (QBER) analysis and Bell-CHSH entanglement correlation witnesses.
+- Rigorous statistical threshold testing using one-tailed Hoeffding bounds and exact Binomial p-values.
+- Simulation engine for 7 quantum cyber attack vectors: intercept-resend, ancilla probing, MITM, forgery, framing, replay, and channel jamming.
+- Interactive web-based cyber command center dashboard and command-line execution runner.
 
 ## ⬢ Technologies Used
 - Python 3.10+
