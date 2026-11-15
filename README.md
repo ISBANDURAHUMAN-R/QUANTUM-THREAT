@@ -4,8 +4,29 @@
 
 # ◈ Quantum Threat Detection Engine
 
+[![CI](https://github.com/ISBANDURAHUMAN-R/QUANTUM-THREAT/actions/workflows/ci.yml/badge.svg)](https://github.com/ISBANDURAHUMAN-R/QUANTUM-THREAT/actions)
+
 ## ◆ About the Project
 This framework provides a quantum-inspired cyber threat detection engine engineered for teleportation-based Quantum Digital Signature (QDS) protocols. It identifies threats to digital signature authenticity and integrity without relying on artificial intelligence or machine learning heuristics. Security verification is derived strictly from foundational quantum mechanics, including Pauli error decomposition, Bell-CHSH entanglement witnesses, and rigorous statistical threshold bounds.
+
+```mermaid
+flowchart TD
+    subgraph Protocol["Quantum Digital Signature Protocol"]
+        Alice["Alice (Signer)"] -->|"Entangled Bell Pairs"| Channel["Quantum Channel"]
+        Channel -->|"Teleported States"| Bob["Bob (Recipient)"]
+        Channel -->|"Verification Qubits"| Charlie["Charlie (Auditor)"]
+    end
+    subgraph Engine["Threat Detection Engine"]
+        Channel -->|"Qubit Disturbance"| Detector["Threat Detector"]
+        Detector -->|"Pauli Error Decomposition"| QBER["QBER & Decoy State Analyzer"]
+        Detector -->|"Entanglement Witness"| CHSH["Bell-CHSH Correlator"]
+        QBER --> Bound["Hoeffding & Binomial Statistical Bounds"]
+        CHSH --> Bound
+    end
+    Bound -->|"Tamper-Proof Verdict"| Verdict{"Signature Verification"}
+    Verdict -->|"Authentic (P < 10^-5)"| Accept["Signature Accepted"]
+    Verdict -->|"Eavesdropping Detected"| Reject["Abort & Alert Command Center"]
+```
 
 ## ❖ Key Features
 - Multi-party quantum teleportation QDS protocol implementation connecting Alice (Signer), Bob (Recipient), and Charlie (Auditor).
