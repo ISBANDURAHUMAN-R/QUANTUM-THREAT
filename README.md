@@ -11,21 +11,21 @@ This framework provides a quantum-inspired cyber threat detection engine enginee
 
 ```mermaid
 flowchart TD
-    subgraph Protocol ["Quantum Digital Signature Protocol"]
-        Alice["Alice (Signer)"] -->|"Entangled Bell Pairs"| Channel["Quantum Channel"]
-        Channel -->|"Teleported States"| Bob["Bob (Recipient)"]
-        Channel -->|"Verification Qubits"| Charlie["Charlie (Auditor)"]
+    subgraph Protocol ["&nbsp; Quantum Digital Signature Protocol &nbsp;"]
+        Alice["&nbsp; Alice (Signer) &nbsp;"] -->|"&nbsp; Entangled Pairs &nbsp;"| Channel["&nbsp; Quantum Channel &nbsp;"]
+        Channel -->|"&nbsp; Teleported States &nbsp;"| Bob["&nbsp; Bob (Recipient) &nbsp;"]
+        Channel -->|"&nbsp; Verification &nbsp;"| Charlie["&nbsp; Charlie (Auditor) &nbsp;"]
     end
-    subgraph Engine ["Threat Detection Engine"]
-        Channel -->|"Qubit Disturbance"| Detector["Threat Detector"]
-        Detector -->|"Pauli Error<br/>Decomposition"| QBER["QBER & Decoy<br/>State Analyzer"]
-        Detector -->|"Entanglement Witness"| CHSH["Bell-CHSH Correlator"]
-        QBER --> Bound["Hoeffding & Binomial<br/>Statistical Bounds"]
+    subgraph Engine ["&nbsp; Threat Detection Engine &nbsp;"]
+        Channel -->|"&nbsp; Disturbance &nbsp;"| Detector["&nbsp; Threat Detector &nbsp;"]
+        Detector -->|"&nbsp; Pauli Error &nbsp;<br/>&nbsp; Decomposition &nbsp;"| QBER["&nbsp; QBER &amp; Decoy &nbsp;<br/>&nbsp; State Analyzer &nbsp;"]
+        Detector -->|"&nbsp; Entanglement &nbsp;"| CHSH["&nbsp; Bell-CHSH &nbsp;<br/>&nbsp; Correlator &nbsp;"]
+        QBER --> Bound["&nbsp; Hoeffding &amp; &nbsp;<br/>&nbsp; Binomial Bounds &nbsp;"]
         CHSH --> Bound
     end
-    Bound -->|"Tamper-Proof Verdict"| Verdict{"Signature Verification"}
-    Verdict -->|"Authentic (P < 10^-5)"| Accept["Signature Accepted"]
-    Verdict -->|"Eavesdropping Detected"| Reject["Abort & Alert<br/>Command Center"]
+    Bound -->|"&nbsp; Tamper-Proof &nbsp;"| Verdict{"&nbsp; Signature &nbsp;<br/>&nbsp; Verification &nbsp;"}
+    Verdict -->|"&nbsp; Authentic &nbsp;"| Accept["&nbsp; Signature &nbsp;<br/>&nbsp; Accepted &nbsp;"]
+    Verdict -->|"&nbsp; Eavesdropping &nbsp;"| Reject["&nbsp; Abort &amp; Alert &nbsp;<br/>&nbsp; Command Center &nbsp;"]
 ```
 
 ## ❖ Key Features
