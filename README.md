@@ -11,21 +11,21 @@ This framework provides a quantum-inspired cyber threat detection engine enginee
 
 ```mermaid
 flowchart TD
-    subgraph Protocol["Quantum Digital Signature Protocol"]
+    subgraph Protocol ["Quantum Digital Signature Protocol"]
         Alice["Alice (Signer)"] -->|"Entangled Bell Pairs"| Channel["Quantum Channel"]
         Channel -->|"Teleported States"| Bob["Bob (Recipient)"]
         Channel -->|"Verification Qubits"| Charlie["Charlie (Auditor)"]
     end
-    subgraph Engine["Threat Detection Engine"]
+    subgraph Engine ["Threat Detection Engine"]
         Channel -->|"Qubit Disturbance"| Detector["Threat Detector"]
-        Detector -->|"Pauli Error Decomposition"| QBER["QBER & Decoy State Analyzer"]
+        Detector -->|"Pauli Error<br/>Decomposition"| QBER["QBER & Decoy<br/>State Analyzer"]
         Detector -->|"Entanglement Witness"| CHSH["Bell-CHSH Correlator"]
-        QBER --> Bound["Hoeffding & Binomial Statistical Bounds"]
+        QBER --> Bound["Hoeffding & Binomial<br/>Statistical Bounds"]
         CHSH --> Bound
     end
     Bound -->|"Tamper-Proof Verdict"| Verdict{"Signature Verification"}
     Verdict -->|"Authentic (P < 10^-5)"| Accept["Signature Accepted"]
-    Verdict -->|"Eavesdropping Detected"| Reject["Abort & Alert Command Center"]
+    Verdict -->|"Eavesdropping Detected"| Reject["Abort & Alert<br/>Command Center"]
 ```
 
 ## ❖ Key Features
