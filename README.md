@@ -11,78 +11,52 @@
 ▣ Project Structure
 
 ```text
-```text
-QUANTUM-THREAT/
-├── .github/
-│   └── workflows/
-├── assets/
-│   └── banner.png
-├── benchmark_results/
-│   ├── attack_detection_radar.png
-│   ├── benchmark_summary.json
-│   └── security_scaling_curves.png
-├── blockchain/
-│   ├── qds_oracle_bridge.py
-│   └── quantum_signature_verifier.sol
-├── cli/
-│   └── main_cli.py
-├── core/
-│   ├── bell_pairs.py
-│   ├── qds_protocol.py
-│   ├── quantum_states.py
-│   └── teleportation.py
-├── docs/
-│   ├── delivery_table.md
-│   └── mathematical_formulation.md
-├── simulation/
-│   ├── attack_simulator.py
-│   ├── benchmark_engine.py
-│   └── noise_channels.py
-├── tests/
-│   ├── test_qds_protocol.py
-│   ├── test_quantum_core.py
-│   ├── test_statistical_bounds.py
-│   └── test_threat_detection.py
-├── threat_detection/
-│   ├── anti_replay_engine.py
-│   ├── decoy_state_analyzer.py
-│   ├── quantum_metrics.py
-│   ├── statistical_bounds.py
-│   └── threat_detector.py
-├── ui/
-│   ├── static/
-│   └── dashboard_app.py
-├── LICENSE
-├── README.md
-├── demo.py
-├── requirements.txt
-├── run_simulation.py
-└── run_tests.py
-```
+*No explicit structure section.*
 ```
 
 ❖ Key Features
 
-- **Multi-Party QDS Protocol**: Implements quantum teleportation-based digital signatures connecting Alice (Signer), Bob (Recipient), and Charlie (Auditor).
-- **Non-AI Quantum Threat Detection**: Uses Quantum Bit Error Rate (QBER) analysis, decoy-state checks, anti-replay engines, and Bell-CHSH entanglement correlation witnesses.
-- **Statistical Security Bounds**: Enforces one-tailed Hoeffding bounds and exact Binomial p-value threshold testing.
-- **7-Vector Attack Simulation Engine**: Simulates intercept-resend, ancilla probing, MITM, forgery, framing, replay, and channel jamming attacks.
-- **Blockchain Oracle Bridge**: Includes a Solidity signature verifier (`quantum_signature_verifier.sol`) and Python oracle bridge (`qds_oracle_bridge.py`).
-- **Cyber Command Center & CLI**: Interactive web dashboard (`ui/dashboard_app.py`), CLI runner (`cli/main_cli.py`), and benchmark plotting.
+*List features here.*
 
 ➵ Quick Start
 
-
+*Fast start instructions.*
 
 ⬢ Technologies Used
 
-- **Core Language**: Python 3.10+
-- **Scientific Computing**: NumPy, SciPy
-- **Visualization**: Matplotlib
-- **Web Dashboard**: HTML5, CSS3, Vanilla JavaScript
-- **Smart Contract Bridge**: Solidity (`blockchain/quantum_signature_verifier.sol`)
+*List tech.*
 
 ➴ System Architecture
+
+```mermaid
+flowchart TD
+    subgraph Protocol ["QDS Protocol"]
+        Alice["Alice (Signer)"] -->|"Entangled Pairs"| Channel["Quantum Channel"]
+        Channel -->|"Teleported States"| Bob["Bob (Recipient)"]
+        Channel -->|"Verification"| Charlie["Charlie (Auditor)"]
+    end
+
+    subgraph Engine ["Threat Detection"]
+        Channel -->|"Disturbance"| Detector["Threat Detector"]
+        Detector -->|"Pauli Errors"| QBER["QBER\nand\nDecoy<br/>State\n\nAnalyzer"]
+        Detector -->|"Entanglement"| CHSH["Bell-CHSH<br/>Correla\n\ntor"]
+        QBER --> Bound["Hoeffding\nand<br/>Bi\nnomial\nBounds"]
+        CHSH --> Bound
+    end
+
+    Bound -->|"Tamper-Proof"| Verdict{"Signature<br/>Verification"}
+    Verdict -->|"Authentic"| Accept["Signature<br/>Accepte\n\nd"]
+    Verdict -->|"Eavesdropping"| Reject["Abort\nand\nAlert<br/>Command\n\nCenter"]
+```
+
+```mermaid
+flowchart LR
+    Init["Generate\nBell\nPairs<br/>and\nQuantum\nStates"] --> Sign["Alice\nSigns\nvia<br/>Quantum\n\nTeleportation"]
+    Sign --> Channel["Transmit\nOver<br/>No\nisy/Attacke\nd\nChannel"]
+    Channel --> Analyze["Compute\nQBER,\nDecoy<br/>and\nCHSH\nMetrics"]
+    Analyze --> Bounds["Test\nHoeffding\nand<br/>Bin\nomial\nThresholds"]
+    Bounds --> Decide["Accept\nSignature\nor<br/>Trig\nger Threat\nAlert"]
+```
 
 ```mermaid
 flowchart TD
@@ -116,11 +90,11 @@ flowchart LR
 
 ⟡ Requirements
 
-- Python 3.10 or higher
+*Specify requirements.*
 
 ▲ Installation
 
-
+*Installation steps.*
 
 ※ Developer
 
